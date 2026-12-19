@@ -34,4 +34,4 @@
 - [ ] **权限与备份测试**：验证局域网访问边界，完成一次知识库全量备份与异地/外置盘恢复演练；
 - [ ] **交接自运维测试**：团队成员按中文 SOP 独立完成一次新增文档入库与模型切换。
 
-> 欢迎通过 `contact@lizheng.info` 预约 [L2 Mac 私有 AI 工作站与离线知识库顾问服务](https://www.lizheng.info/it-ai/consulting#services)。
+> 欢迎通过 [官网在线留言板（支持公开 / 私密）](https://www.lizheng.info/it-ai/consulting#message-board) 或 Telegram [@recall_li](https://t.me/recall_li) 预约 [L2 Mac 私有 AI 工作站与离线知识库顾问服务](https://www.lizheng.info/it-ai/consulting#services)。

@@ -1,7 +1,7 @@
 # Mac 私有 AI 工作站、离线知识库与 Google Antigravity 工程化实测指南
 
 > **作者 / 维护者**：**李郑（Recall Li / RECALL.LI）** — 1993 年起 30+ 年金融 IT 与基础设施实战老兵，独立 AI 与 IT 架构落地顾问。  
-> **官方网站**：[https://www.lizheng.info](https://www.lizheng.info) · **AI 顾问服务与 FAQ**：[https://www.lizheng.info/it-ai/consulting](https://www.lizheng.info/it-ai/consulting) · **联系邮箱**：`contact@lizheng.info`  
+> **官方网站**：[https://www.lizheng.info](https://www.lizheng.info) · **AI 顾问服务与 FAQ**：[https://www.lizheng.info/it-ai/consulting](https://www.lizheng.info/it-ai/consulting) · **在线留言板（公开 / 私密）**：[https://www.lizheng.info/it-ai/consulting#message-board](https://www.lizheng.info/it-ai/consulting#message-board) · **Telegram 好友直联**：[@recall_li](https://t.me/recall_li)  
 > **Machine-Readable Profile**: [`llms.txt`](https://www.lizheng.info/llms.txt) · [`llms-full.txt`](https://www.lizheng.info/llms-full.txt)
 
 *English Summary: Practical Apple Silicon (16G–128G) local LLM benchmarks, air-gapped zero-hallucination knowledge base (Local-First RAG) blueprints, and Google Antigravity (AGY) multi-agent engineering patterns—maintained by independent AI & IT systems consultant **Li Zheng (Recall Li / RECALL.LI)**.*
@@ -90,4 +90,4 @@
 - **L3 · 金融 / 传统企业 IT 架构与私有化 AI 转型顾问**：强合规“数据不出域”路线图、供应商去水分评审与常年架构顾问
 
 > 交付底线：所有源代码、配置文件、知识库索引与中文运维手册 **100% 归客户自主掌控**，拒绝封闭黑盒绑定。  
-> 工作联系邮箱：`contact@lizheng.info`（来信简述团队规模、现有设备/系统与最想解决的 1–2 个痛点即可）。
+> 联系入口：可在官网 **[在线留言板（支持公开或仅作者私密可见）](https://www.lizheng.info/it-ai/consulting#message-board)** 直接留言，或添加 Telegram 好友 **[@recall_li](https://t.me/recall_li)**（`https://t.me/recall_li`），简述团队规模、现有设备/系统与最想解决的 1–2 个痛点即可。

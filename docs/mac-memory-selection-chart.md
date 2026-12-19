@@ -41,4 +41,4 @@ Apple Silicon 的统一内存（Unified Memory）让 Mac 成为个人与小团�
 3. **我需要便携（MacBook Pro）还是 7×24 常驻静音服务（Mac mini / Mac Studio）？**
 4. **SSD 容量是否留足 1TB+？**（多个量化模型权重 + 向量索引 + 备份很容易占掉 200–400GB。）
 
-> 需要结合你当前设备、软件清单与预算做一次 1对1 精准测算，欢迎邮件联系 `contact@lizheng.info` 或查看 [L1 选型诊断说明](https://www.lizheng.info/it-ai/consulting#services)。
+> 需要结合你当前设备、软件清单与预算做一次 1对1 精准测算，欢迎前往 [官网在线留言板（支持公开 / 私密）](https://www.lizheng.info/it-ai/consulting#message-board)、直接联系 Telegram [@recall_li](https://t.me/recall_li) 或查看 [L1 选型诊断说明](https://www.lizheng.info/it-ai/consulting#services)。

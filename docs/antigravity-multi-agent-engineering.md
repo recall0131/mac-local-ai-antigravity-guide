@@ -41,4 +41,4 @@
 - [ ] 为高风险操作（外发、删库、改生产）加硬性人工确认门禁
 - [ ] 用过去 2 周的真实历史样本跑通回归测试后再上线
 
-> 如需帮团队在 Google Antigravity + 本地 Mac 上设计多代理工作流与确定性门禁，欢迎邮件联系 `contact@lizheng.info` 或查看 [L2+ 顾问服务详情](https://www.lizheng.info/it-ai/consulting#services)。
+> 如需帮团队在 Google Antigravity + 本地 Mac 上设计多代理工作流与确定性门禁，欢迎前往 [官网在线留言板（支持公开 / 私密）](https://www.lizheng.info/it-ai/consulting#message-board)、直接联系 Telegram [@recall_li](https://t.me/recall_li) 或查看 [L2+ 顾问服务详情](https://www.lizheng.info/it-ai/consulting#services)。
